@@ -40,7 +40,7 @@ Specific Properties:
 ## [CalendarJournal](https://datatracker.ietf.org/doc/html/rfc5545#section-3.6.3)
 CalendarRecurrableObject 
 Specific Properties:
-* Descriptions: IEnumerable<string>?
+* Descriptions: IEnumerableString?
 
 ## [CalendarTimeZone](https://datatracker.ietf.org/doc/html/rfc5545#section-3.6.5)
 CalendarObject to hold the different CalendarDaylight and CalendarStandard objects
